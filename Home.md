@@ -5,11 +5,6 @@
 
 ## Integrantes
 
-![WhatsApp Image 2026-02-17 at 1 17 42 AM](https://github.com/user-attachments/assets/47e63d6b-c66a-4d21-abc5-22fba332642a)
-![WhatsApp Image 2026-02-16 at 8 50 43 PM](https://github.com/user-attachments/assets/e0626547-80ca-47e6-8988-592dbe3dd83e)
-![WhatsApp Image 2026-02-16 at 8 56 22 PM](https://github.com/user-attachments/assets/3f8d5c07-4713-4698-84dc-eabfab548bce)
-![WhatsApp Image 2026-02-16 at 9 47 21 PM](https://github.com/user-attachments/assets/60677278-29ce-419f-9769-9f2f0b7cd964)
-![WhatsApp Image 2026-02-17 at 1 24 13 AM](https://github.com/user-attachments/assets/8f296886-345e-418e-9a21-d1acd69213b2)
 
 <table>
 <tr>
