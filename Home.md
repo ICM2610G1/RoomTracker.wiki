@@ -88,11 +88,12 @@ Me gusta la música, cocinar y diseñar
 ---
 
 # Entregables
+## Requisitos funcionales diagrama de casos de uso, diagrama de clases, diagrama de navegacion semana 4. 
 [Copy of RoomTracker.pdf](https://github.com/user-attachments/files/25357461/Copy.of.RoomTracker.pdf)
 [Ver Presentación en 4K]
 
 
-##Pantallas de la Aplicación
+## Pantallas de la Aplicación
 
 <img src="https://github.com/user-attachments/assets/3f4eea6d-e4e6-4e93-be4a-d0c983d734b6" style="max-width:1600px; width:100%;">
 
