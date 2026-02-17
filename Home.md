@@ -9,7 +9,7 @@
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/47e63d6b-c66a-4d21-abc5-22fba332642a" width="200">
+<img src="https://github.com/user-attachments/assets/e0626547-80ca-47e6-8988-592dbe3dd83e" width="200">
 </td>
 <td>
 
@@ -25,7 +25,7 @@ Me gusta ir al gym, tocar guitarra y aprender bastante de cosas nuevas
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/e0626547-80ca-47e6-8988-592dbe3dd83e" width="200">
+<img src="https://github.com/user-attachments/assets/47e63d6b-c66a-4d21-abc5-22fba332642a" width="200">
 </td>
 <td>
 
