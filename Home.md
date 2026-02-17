@@ -1,8 +1,24 @@
-# HumanServices  
-<img width="1024" height="1024" alt="HumanServices" src="https://github.com/user-attachments/assets/5e902cd6-643e-4b02-a9c8-fa83d61888cf" style="max-width:400px; height:auto; />
+<h1 align="center">HumanServices</h1>
 
-## Proyecto: RoomTracker  
-<img width="1024" height="1024" alt="RoomTracker" src="https://github.com/user-attachments/assets/d534607a-b31e-40dc-b873-3e1e9ffac695" style="max-width:400px; height:auto; />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e902cd6-643e-4b02-a9c8-fa83d61888cf"
+       style="max-width:350px; height:auto;">
+</p>
+
+<hr>
+
+<h2 align="center">Proyecto</h2>
+
+<h1 align="center">RoomTracker</h1>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d534607a-b31e-40dc-b873-3e1e9ffac695"
+       style="max-width:350px; height:auto;">
+</p>
+
+<p align="center">
+  <em>Aplicación de navegación para instituciones en busca de informar a sus usuarios al alcance de la mano </em>
+</p>
 
 
 ---
