@@ -25,7 +25,7 @@ Me gusta ir al gym, tocar guitarra y aprender bastante de cosas nuevas
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/60677278-29ce-419f-9769-9f2f0b7cd964" width="200">
+<img src="https://github.com/user-attachments/assets/e0626547-80ca-47e6-8988-592dbe3dd83e" width="200">
 </td>
 <td>
 
@@ -41,7 +41,7 @@ Me gustan los negocios, el deporte y aprender constantemente
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/e0626547-80ca-47e6-8988-592dbe3dd83e" width="200">
+<img src="https://github.com/user-attachments/assets/60677278-29ce-419f-9769-9f2f0b7cd964" width="200">
 </td>
 <td>
 
