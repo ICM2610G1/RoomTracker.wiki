@@ -89,7 +89,8 @@ Me gusta la música, cocinar y diseñar
 
 # Entregables
 [Copy of RoomTracker.pdf](https://github.com/user-attachments/files/25357461/Copy.of.RoomTracker.pdf)
-[Ver Presentación en 4K](Copy of RoomTracker.pdf)
+[Ver Presentación en 4K]
+
 
 ##Pantallas de la Aplicación
 
