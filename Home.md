@@ -92,40 +92,6 @@ Me gusta la música, cocinar y diseñar
 
 ##Pantallas de la Aplicación
 
-![WhatsApp Image 2026-02-16 at 11 02 26 PM](https://github.com/user-attachments/assets/3f4eea6d-e4e6-4e93-be4a-d0c983d734b6)
-
-![WhatsApp Image 2026-02-16 at 11 02 31 PM](https://github.com/user-attachments/assets/a00a337d-0071-436e-96cd-ddeaf78cf707)
-
-![WhatsApp Image 2026-02-16 at 11 02 56 PM](https://github.com/user-attachments/assets/5a330397-254f-4fc9-a6cd-8bf1933bac7d)
-
-![WhatsApp Image 2026-02-16 at 11 03 06 PM](https://github.com/user-attachments/assets/1573de35-2551-4ae5-90ad-cd3c26856a03)
-
-![WhatsApp Image 2026-02-16 at 11 03 28 PM](https://github.com/user-attachments/assets/1811e320-322e-4731-919f-bd8bb733fea1)
-
-![WhatsApp Image 2026-02-16 at 11 04 17 PM](https://github.com/user-attachments/assets/3313a6c2-e1f1-4018-8cc5-9582a61cb70b)
-
-![WhatsApp Image 2026-02-16 at 11 04 34 PM](https://github.com/user-attachments/assets/8fe8f2df-41ff-448b-841e-0ad29b7ad51b)
-
-![WhatsApp Image 2026-02-16 at 11 04 43 PM](https://github.com/user-attachments/assets/b2ae10a2-f21f-4896-baad-0bc492740394)
-
-![WhatsApp Image 2026-02-16 at 11 04 49 PM](https://github.com/user-attachments/assets/a0135b09-3f7e-4152-b067-0a41e97fdbf1)
-
-![WhatsApp Image 2026-02-16 at 11 07 47 PM](https://github.com/user-attachments/assets/90a47945-fabb-4b66-ad8c-780fee793dfd)
-
-![WhatsApp Image 2026-02-16 at 11 07 57 PM](https://github.com/user-attachments/assets/8252e4f0-fda5-41b7-9522-e954337021fe)
-
-![WhatsApp Image 2026-02-16 at 11 08 02 PM](https://github.com/user-attachments/assets/682d2ea1-c341-47e1-9066-9f7d6a26c454)
-
-![WhatsApp Image 2026-02-16 at 11 08 07 PM](https://github.com/user-attachments/assets/6a18b708-07b3-44e6-8a9e-1644414b52bb)
-
-![WhatsApp Image 2026-02-16 at 11 08 12 PM](https://github.com/user-attachments/assets/47d62867-e02a-4a8b-9e75-d64237ca4b85)
-
-![WhatsApp Image 2026-02-16 at 11 08 26 PM](https://github.com/user-attachments/assets/f96c10f5-be16-4741-bd71-bc7ee4037c6f)
-
-![WhatsApp Image 2026-02-16 at 11 08 31 PM](https://github.com/user-attachments/assets/3d012495-1410-41c4-a618-cf41908fa942)
-
-![WhatsApp Image 2026-02-16 at 11 08 47 PM](https://github.com/user-attachments/assets/fb52c2b3-975a-4750-979e-fd21bdae36c5)
-
 <img src="https://github.com/user-attachments/assets/3f4eea6d-e4e6-4e93-be4a-d0c983d734b6" style="max-width:1600px; width:100%;">
 
 <img src="https://github.com/user-attachments/assets/a00a337d-0071-436e-96cd-ddeaf78cf707" style="max-width:1600px; width:100%;">
