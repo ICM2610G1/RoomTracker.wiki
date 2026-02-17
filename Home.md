@@ -105,7 +105,7 @@ Me gusta la música, cocinar y diseñar
 </table>
 ---
 
-# Entregables
+# Entregables Semana 4
 ## Requisitos funcionales diagrama de casos de uso, diagrama de clases, diagrama de navegacion semana 4. 
 [Copy of RoomTracker.pdf](https://github.com/user-attachments/files/25357461/Copy.of.RoomTracker.pdf)
 [Ver Presentación en 4K]
