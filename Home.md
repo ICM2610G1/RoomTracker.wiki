@@ -1,8 +1,8 @@
 # HumanServices  
-<img width="1024" height="1024" alt="HumanServices" src="https://github.com/user-attachments/assets/5e902cd6-643e-4b02-a9c8-fa83d61888cf" />
+<img width="1024" height="1024" alt="HumanServices" src="https://github.com/user-attachments/assets/5e902cd6-643e-4b02-a9c8-fa83d61888cf" style="max-width:400px; height:auto; />
 
 ## Proyecto: RoomTracker  
-<img width="1024" height="1024" alt="RoomTracker" src="https://github.com/user-attachments/assets/d534607a-b31e-40dc-b873-3e1e9ffac695" />
+<img width="1024" height="1024" alt="RoomTracker" src="https://github.com/user-attachments/assets/d534607a-b31e-40dc-b873-3e1e9ffac695" style="max-width:400px; height:auto; />
 
 
 ---
