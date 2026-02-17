@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <em>Aplicación de navegación para instituciones en busca de informar a sus usuarios al alcance de la mano </em>
+  <em>Aplicación de navegación para instituciones en busca de informar a sus usuarios al alcance de la mano la ubicacion y la informacion de cada uno</em>
 </p>
 
 
