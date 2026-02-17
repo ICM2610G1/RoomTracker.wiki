@@ -9,7 +9,7 @@
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/47e63d6b-c66a-4d21-abc5-22fba332642a" width="200">
+<img src="https://github.com/user-attachments/assets/3f8d5c07-4713-4698-84dc-eabfab548bce" width="200">
 </td>
 <td>
 
@@ -57,7 +57,8 @@ Me gusta los videojuegos, la musica y hacer nuevas amistades en el camino
 <table>
 <tr>
 <td width="200px">
-<img src="https://github.com/user-attachments/assets/3f8d5c07-4713-4698-84dc-eabfab548bce" width="200">
+
+<img src="https://github.com/user-attachments/assets/47e63d6b-c66a-4d21-abc5-22fba332642a" width="200">
 </td>
 <td>
 
