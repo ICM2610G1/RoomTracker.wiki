@@ -114,36 +114,50 @@ Me gusta la música, cocinar y diseñar
 
 ## Pantallas de la Aplicación
 
-<img src="https://github.com/user-attachments/assets/3f4eea6d-e4e6-4e93-be4a-d0c983d734b6" style="max-width:1600px; width:100%;">
+![WhatsApp Image 2026-02-17 at 1 13 47 PM](https://github.com/user-attachments/assets/ba903c1e-e995-49d3-ba68-c91d6d07153a)
+Pantalla de incicio de sesion para elegir campus
+![WhatsApp Image 2026-02-17 at 1 14 02 PM](https://github.com/user-attachments/assets/666aa17f-0d13-4136-85ba-7c56c8c72d21)
+Pantalla de inicio de sesion teniendo un campus privado
 
-<img src="https://github.com/user-attachments/assets/a00a337d-0071-436e-96cd-ddeaf78cf707" style="max-width:1600px; width:100%;">
+![WhatsApp Image 2026-02-17 at 1 14 20 PM](https://github.com/user-attachments/assets/4f40627c-2590-4609-8dd9-9c9ca72727e1)
+registro de usuario de institucion privada
 
-<img src="https://github.com/user-attachments/assets/5a330397-254f-4fc9-a6cd-8bf1933bac7d" style="max-width:1600px; width:100%;">
+![WhatsApp Image 2026-02-17 at 1 14 41 PM](https://github.com/user-attachments/assets/afda44d2-b08f-4c6b-866a-8c58aadd7a28)
+codigo de autenticacion de registro
 
-<img src="https://github.com/user-attachments/assets/1573de35-2551-4ae5-90ad-cd3c26856a03" style="max-width:1600px; width:100%;">
 
-<img src="https://github.com/user-attachments/assets/1811e320-322e-4731-919f-bd8bb733fea1" style="max-width:1600px; width:100%;">
+![WhatsApp Image 2026-02-17 at 1 15 10 PM](https://github.com/user-attachments/assets/4318c80c-cdc1-4e01-b595-973db35a5de3)
+pantalla de confirmacion de registro exitoso
+![WhatsApp Image 2026-02-17 at 1 15 25 PM](https://github.com/user-attachments/assets/d71b49d1-3155-4784-ac82-03ff3e4f4714)
+pantalla de recuperacion acceso
+![WhatsApp Image 2026-02-17 at 1 15 50 PM](https://github.com/user-attachments/assets/716cce8e-e013-4e4e-9948-baffaaa78b78)
+pantalla de link de acceso enviado exitosamente al correo institucional
+![WhatsApp Image 2026-02-17 at 1 18 11 PM](https://github.com/user-attachments/assets/7aa99b68-5584-44fb-bbff-afb93a89b06b)
+pantalla principal en estado inicial con 2 botones(ajustes, mas botones) y el menu principal(abajo)
+![WhatsApp Image 2026-02-17 at 1 23 00 PM](https://github.com/user-attachments/assets/bf6a3618-5158-4c87-822e-fef2338cd807)
+despliegue de boton de mas opciones que posee opciones cambiar el campus como amigos zoom centrar poligono del campus o ubicacion actual y compartir ubicacion
+![WhatsApp Image 2026-02-17 at 1 23 39 PM](https://github.com/user-attachments/assets/9715d927-6c1f-4f14-b626-595ae571f457)
+ocultar puntos de interes
+![WhatsApp Image 2026-02-17 at 1 23 51 PM](https://github.com/user-attachments/assets/f385d7cf-0d54-49b2-9e2e-b00e254323a4)
+mostrar puntos de interes
+![WhatsApp Image 2026-02-17 at 1 50 54 PM](https://github.com/user-attachments/assets/9332335f-3200-458c-a9ce-57745f9c1477)
+permitir clickear el punto de interes para ver la tarjeta informativa a el 
+![WhatsApp Image 2026-02-17 at 1 24 02 PM](https://github.com/user-attachments/assets/801dff4a-3fbc-4f92-aa9f-1021addee387)
+cambiar de campus el fondo representa otro campus
+![WhatsApp Image 2026-02-17 at 1 24 23 PM](https://github.com/user-attachments/assets/352da510-e406-403c-a1f1-1ccb253f24b2)
+boton compartir ubicacion
+![WhatsApp Image 2026-02-17 at 1 24 53 PM](https://github.com/user-attachments/assets/aed890c1-a9ba-4529-883b-e9ed58ce2e3c)
+boton ajustes
+![WhatsApp Image 2026-02-17 at 1 25 02 PM](https://github.com/user-attachments/assets/41d44eff-21a6-4799-8b57-1dc3ed08dc71)
+boton chat de servicios
+![WhatsApp Image 2026-02-17 at 1 25 12 PM](https://github.com/user-attachments/assets/4f2f6c46-1c51-4e11-aaa9-2eed635996c5)
+chat de servicio especifico
+![WhatsApp Image 2026-02-17 at 1 25 31 PM](https://github.com/user-attachments/assets/e8009748-aa58-437b-8c39-74139c05b7f9)
+boton de amigos de pagina principal
+![WhatsApp Image 2026-02-17 at 1 34 57 PM](https://github.com/user-attachments/assets/e8344070-97c9-4478-ac23-c46766656614)
+boton de busqueda de punto de interes
+![WhatsApp Image 2026-02-17 at 1 35 09 PM](https://github.com/user-attachments/assets/4d403c2e-cef3-4f2d-b3a4-c4eca978e3d5)
+boton de punto de interes
 
-<img src="https://github.com/user-attachments/assets/3313a6c2-e1f1-4018-8cc5-9582a61cb70b" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/8fe8f2df-41ff-448b-841e-0ad29b7ad51b" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/b2ae10a2-f21f-4896-baad-0bc492740394" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/a0135b09-3f7e-4152-b067-0a41e97fdbf1" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/90a47945-fabb-4b66-ad8c-780fee793dfd" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/8252e4f0-fda5-41b7-9522-e954337021fe" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/682d2ea1-c341-47e1-9066-9f7d6a26c454" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/6a18b708-07b3-44e6-8a9e-1644414b52bb" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/47d62867-e02a-4a8b-9e75-d64237ca4b85" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/f96c10f5-be16-4741-bd71-bc7ee4037c6f" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/3d012495-1410-41c4-a618-cf41908fa942" style="max-width:1600px; width:100%;">
-
-<img src="https://github.com/user-attachments/assets/fb52c2b3-975a-4750-979e-fd21bdae36c5" style="max-width:1600px; width:100%;">
+![WhatsApp Image 2026-02-17 at 1 35 53 PM](https://github.com/user-attachments/assets/4ea56b05-8a32-4869-a62a-4d8599a9a1e3)
+boton de tarjeta de punto de interes (el azul)
