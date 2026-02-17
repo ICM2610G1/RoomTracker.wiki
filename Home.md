@@ -113,51 +113,126 @@ Me gusta la música, cocinar y diseñar
 
 
 ## Pantallas de la Aplicación
+<h1 align="center">Pantallas de la Aplicación (RoomTracker)</h1>
+<p align="center"><em>Flujo completo: acceso → mapa → opciones → POIs → tarjeta → chat → amigos</em></p>
 
-![WhatsApp Image 2026-02-17 at 1 13 47 PM](https://github.com/user-attachments/assets/ba903c1e-e995-49d3-ba68-c91d6d07153a)
-Pantalla de incicio de sesion para elegir campus
-![WhatsApp Image 2026-02-17 at 1 14 02 PM](https://github.com/user-attachments/assets/666aa17f-0d13-4136-85ba-7c56c8c72d21)
-Pantalla de inicio de sesion teniendo un campus privado
+<hr>
 
-![WhatsApp Image 2026-02-17 at 1 14 20 PM](https://github.com/user-attachments/assets/4f40627c-2590-4609-8dd9-9c9ca72727e1)
-registro de usuario de institucion privada
+<h2>Autenticación y Acceso</h2>
 
-![WhatsApp Image 2026-02-17 at 1 14 41 PM](https://github.com/user-attachments/assets/afda44d2-b08f-4c6b-866a-8c58aadd7a28)
-codigo de autenticacion de registro
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ba903c1e-e995-49d3-ba68-c91d6d07153a" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Pantalla de inicio de sesión (Selección de campus):</strong> permite elegir el campus desde una lista desplegable antes de autenticar.</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/666aa17f-0d13-4136-85ba-7c56c8c72d21" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Inicio de sesión (Campus privado):</strong> acceso con correo institucional y contraseña obligatorios.</p>
 
-![WhatsApp Image 2026-02-17 at 1 15 10 PM](https://github.com/user-attachments/assets/4318c80c-cdc1-4e01-b595-973db35a5de3)
-pantalla de confirmacion de registro exitoso
-![WhatsApp Image 2026-02-17 at 1 15 25 PM](https://github.com/user-attachments/assets/d71b49d1-3155-4784-ac82-03ff3e4f4714)
-pantalla de recuperacion acceso
-![WhatsApp Image 2026-02-17 at 1 15 50 PM](https://github.com/user-attachments/assets/716cce8e-e013-4e4e-9948-baffaaa78b78)
-pantalla de link de acceso enviado exitosamente al correo institucional
-![WhatsApp Image 2026-02-17 at 1 18 11 PM](https://github.com/user-attachments/assets/7aa99b68-5584-44fb-bbff-afb93a89b06b)
-pantalla principal en estado inicial con 2 botones(ajustes, mas botones) y el menu principal(abajo)
-![WhatsApp Image 2026-02-17 at 1 23 00 PM](https://github.com/user-attachments/assets/bf6a3618-5158-4c87-822e-fef2338cd807)
-despliegue de boton de mas opciones que posee opciones cambiar el campus como amigos zoom centrar poligono del campus o ubicacion actual y compartir ubicacion
-![WhatsApp Image 2026-02-17 at 1 23 39 PM](https://github.com/user-attachments/assets/9715d927-6c1f-4f14-b626-595ae571f457)
-ocultar puntos de interes
-![WhatsApp Image 2026-02-17 at 1 23 51 PM](https://github.com/user-attachments/assets/f385d7cf-0d54-49b2-9e2e-b00e254323a4)
-mostrar puntos de interes
-![WhatsApp Image 2026-02-17 at 1 50 54 PM](https://github.com/user-attachments/assets/9332335f-3200-458c-a9ce-57745f9c1477)
-permitir clickear el punto de interes para ver la tarjeta informativa a el 
-![WhatsApp Image 2026-02-17 at 1 24 02 PM](https://github.com/user-attachments/assets/801dff4a-3fbc-4f92-aa9f-1021addee387)
-cambiar de campus el fondo representa otro campus
-![WhatsApp Image 2026-02-17 at 1 24 23 PM](https://github.com/user-attachments/assets/352da510-e406-403c-a1f1-1ccb253f24b2)
-boton compartir ubicacion
-![WhatsApp Image 2026-02-17 at 1 24 53 PM](https://github.com/user-attachments/assets/aed890c1-a9ba-4529-883b-e9ed58ce2e3c)
-boton ajustes
-![WhatsApp Image 2026-02-17 at 1 25 02 PM](https://github.com/user-attachments/assets/41d44eff-21a6-4799-8b57-1dc3ed08dc71)
-boton chat de servicios
-![WhatsApp Image 2026-02-17 at 1 25 12 PM](https://github.com/user-attachments/assets/4f2f6c46-1c51-4e11-aaa9-2eed635996c5)
-chat de servicio especifico
-![WhatsApp Image 2026-02-17 at 1 25 31 PM](https://github.com/user-attachments/assets/e8009748-aa58-437b-8c39-74139c05b7f9)
-boton de amigos de pagina principal
-![WhatsApp Image 2026-02-17 at 1 34 57 PM](https://github.com/user-attachments/assets/e8344070-97c9-4478-ac23-c46766656614)
-boton de busqueda de punto de interes
-![WhatsApp Image 2026-02-17 at 1 35 09 PM](https://github.com/user-attachments/assets/4d403c2e-cef3-4f2d-b3a4-c4eca978e3d5)
-boton de punto de interes
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4f40627c-2590-4609-8dd9-9c9ca72727e1" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Registro de usuario (Institución privada):</strong> creación de cuenta para campus que requieren autenticación.</p>
 
-![WhatsApp Image 2026-02-17 at 1 35 53 PM](https://github.com/user-attachments/assets/4ea56b05-8a32-4869-a62a-4d8599a9a1e3)
-boton de tarjeta de punto de interes (el azul)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/afda44d2-b08f-4c6b-866a-8c58aadd7a28" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Verificación por código:</strong> confirmación de registro mediante código de autenticación.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4318c80c-cdc1-4e01-b595-973db35a5de3" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Registro exitoso:</strong> confirmación visual de creación de cuenta completada.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d71b49d1-3155-4784-ac82-03ff3e4f4714" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Recuperación de acceso:</strong> pantalla para solicitar restablecimiento de contraseña.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/716cce8e-e013-4e4e-9948-baffaaa78b78" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Enlace enviado:</strong> confirmación de envío del link al correo institucional registrado.</p>
+
+<hr>
+
+<h2>Pantalla Principal y Navegación</h2>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7aa99b68-5584-44fb-bbff-afb93a89b06b" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Pantalla principal (Estado inicial):</strong> mapa con botones de acceso rápido (Ajustes, Más opciones) y menú principal inferior.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bf6a3618-5158-4c87-822e-fef2338cd807" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Menú “Más opciones”:</strong> cambiar campus, amigos, zoom, centrar polígono, centrar ubicación actual y compartir ubicación.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9715d927-6c1f-4f14-b626-595ae571f457" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Ocultar POIs:</strong> opción para desactivar la visualización de puntos de interés en el mapa.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f385d7cf-0d54-49b2-9e2e-b00e254323a4" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Mostrar POIs:</strong> opción para activar la visualización de puntos de interés en el mapa.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9332335f-3200-458c-a9ce-57745f9c1477" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Interacción con POI:</strong> permite seleccionar un punto de interés y abrir su tarjeta informativa.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/801dff4a-3fbc-4f92-aa9f-1021addee387" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Cambio de campus:</strong> al cambiar campus se actualiza el mapa y el contexto de navegación.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/352da510-e406-403c-a1f1-1ccb253f24b2" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Compartir ubicación:</strong> acceso directo para habilitar/gestionar la ubicación compartida.</p>
+
+<hr>
+
+<h2>Accesos Rápidos: Ajustes, Chat y Amigos</h2>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aed890c1-a9ba-4529-883b-e9ed58ce2e3c" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Ajustes:</strong> acceso a configuración y opciones de cuenta.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/41d44eff-21a6-4799-8b57-1dc3ed08dc71" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Chat de servicios:</strong> acceso al módulo de soporte/servicios desde el mapa.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4f2f6c46-1c51-4e11-aaa9-2eed635996c5" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Chat con servicio específico:</strong> conversación directa usuario ↔ soporte con historial de mensajes.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e8009748-aa58-437b-8c39-74139c05b7f9" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Acceso a Amigos:</strong> módulo para gestionar quién puede ver tu ubicación (pestaña “Me ven”).</p>
+
+<hr>
+
+<h2>Búsqueda de POIs y Tarjeta Informativa</h2>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e8344070-97c9-4478-ac23-c46766656614" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Búsqueda de POI:</strong> permite encontrar puntos de interés rápidamente desde la pantalla principal.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4d403c2e-cef3-4f2d-b3a4-c4eca978e3d5" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Acceso a lista de POIs:</strong> despliega puntos disponibles y categorías según el campus.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4ea56b05-8a32-4869-a62a-4d8599a9a1e3" style="width:100%; max-width:900px; height:auto;">
+</p>
+<p><strong>Tarjeta informativa (botón azul):</strong> muestra detalles del POI y permite iniciar la ruta desde la tarjeta.</p>
