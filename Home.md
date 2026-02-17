@@ -7,8 +7,6 @@
 
 <hr>
 
-<h2 align="center">Proyecto</h2>
-
 <h1 align="center">RoomTracker</h1>
 
 <p align="center">
