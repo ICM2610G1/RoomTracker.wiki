@@ -83,7 +83,7 @@ Me gusta los videojuegos, la musica y hacer nuevas amistades en el camino
 
 ### Juan Felipe Gutierrez Adarme  
 Ingeniería en sistemas
-Desarrollando una mente espiritual buscando la palabra de dios, enfocandome en aprender y generar mis empresas para poder servir a este mundo desde mi ventaja personal, buscando cada dia aprender mas y volverme la persona que quiero ser. Me gusta mi carrera, ir al gimnasio, comer, estudiar y progresar en la vida.
+Desarrollando una mente espiritual buscando la palabra de dios en cada acción , enfocandome en aprender y generar mis empresas para poder servir a este mundo desde mi ventaja personal, buscando cada dia aprender mas y volverme la persona que quiero ser. Me gusta mi carrera, ir al gimnasio, comer, estudiar y progresar en la vida.
 
 </td>
 </tr>
